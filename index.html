@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Konumos · Geçici çalışma masası</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div><span class="brand">Konumos</span><span class="sub">Geçici çalışma masası</span></div><button id="reset">Oturumu bitir</button></header>
+<main><section><h1>Bir soru, birden çok görüş</h1>
+<label for="question">Sorunuz</label><textarea id="question" rows="4" autocomplete="off" spellcheck="false" placeholder="Karşılaştırmak istediğiniz soruyu yazın."></textarea>
+<div class="providers" id="providers" aria-label="Yapay zekâ seçimi"></div>
+<div class="card"><div class="title"><h2 id="name"></h2><a id="visit" target="_blank" rel="noopener noreferrer">Uygulamayı aç ↗</a></div>
+<p id="mode"></p><label class="check"><input type="checkbox" id="confirm"><span id="confirmText"></span></label>
+<div class="actions"><button id="copy" class="primary">Soruyu kopyala</button><button id="arm" hidden>Sekmede aktarımı hazırla</button></div>
+<p class="hint" id="help"></p></div></section>
+<section><div class="title"><h2>Yanıtlar</h2><span id="count">0 yanıt</span></div>
+<label for="answer" id="answerLabel">Seçili aracın yanıtı</label><textarea id="answer" rows="4" autocomplete="off" spellcheck="false" placeholder="Uygulamadan kopyaladığınız yanıtı buraya yapıştırın."></textarea>
+<button id="save">Yanıtı karşılaştırmaya ekle</button><div id="results"></div></section>
+<p id="status" role="status" aria-live="polite"></p>
+<footer>Bu masa soruları ve yanıtları açık sayfanın belleğinde tutar. Pano geçmişi, cihaz yedekleri ve sağlayıcı kayıtları ayrı çalışır. Her araçta yalnız paylaşmak istediğiniz metni kullanın.</footer></main>
+<script src="providers.js"></script><script src="board.js"></script></body></html>

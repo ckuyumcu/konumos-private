@@ -2,7 +2,7 @@
 
 A free local workspace for comparing answers from AI accounts you already use. No API keys, backend, analytics, or signup. Open **index.html** in a current browser. The interface is in Turkish. Optional Chrome/Edge extension for sending a question into an empty editor and bringing selected text back. The user reviews and submits each question in the provider's interface.
 
-[Download the beta ZIP](https://github.com/ckuyumcu/konumos-private/archive/refs/heads/main.zip) · [2030 değerlendirmesi ve model görüşleri](ROADMAP-2030.md)
+[Canlı uygulamayı aç / Open the app](https://ckuyumcu.github.io/konumos-private/) · [Download Beta 1](https://github.com/ckuyumcu/konumos-private/archive/refs/tags/v0.1.0-beta.1.zip) · [2030 değerlendirmesi ve model görüşleri](ROADMAP-2030.md)
 
 ## Hemen dene
 

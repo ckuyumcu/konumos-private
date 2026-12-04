@@ -2,7 +2,7 @@
 
 [English comparison workspace](https://ckuyumcu.github.io/konumos-private/commercial/workspace.html) · [Sample scorecard and commercial pilots](https://ckuyumcu.github.io/konumos-private/commercial/)
 
-Use six existing AI workflows to compare answers. The English web workspace keeps your prompt and replies in tab memory. The original Turkish edition below also supports an optional browser extension.
+Use seven existing AI workflows to compare answers. The English web workspace keeps your prompt and replies in tab memory. The original Turkish edition below also supports an optional browser extension.
 
 A free local workspace for comparing answers from AI accounts you already use. No API keys, backend, analytics, or signup. Open **index.html** in a current browser. The interface is in Turkish. Optional Chrome/Edge extension for sending a question into an empty editor and bringing selected text back. The user reviews and submits each question in the provider's interface.
 
@@ -28,6 +28,7 @@ Chrome veya Edge’de uzantı yönetiminde **Geliştirici modu → Paketlenmemi�
 | Claude | claude.ai veya uygulama | Proje dışında Incognito. Sağlayıcı/kurum saklama kuralları geçerlidir. [Claude](https://support.claude.com/en/articles/12260368-use-incognito-chats) |
 | Gemini | Gemini Apps | Desteklenen kişisel hesapta Geçici sohbet. Google geçici içeriği 72 saat tutabildiğini bildirir. [Google](https://support.google.com/gemini/answer/13594961) |
 | Grok | grok.com | Private Chat. Olağan 30 günlük silme süresinin güvenlik/hukuk istisnaları vardır. [Grok](https://x.ai/legal/privacy-policy) |
+| Perplexity | perplexity.ai | Yeni bir Incognito oturumu açıp ekrandaki göstergeyi kontrol edin. [Perplexity](https://www.perplexity.ai/) |
 | ChatGPT | chatgpt.com veya uygulama | Geçici Sohbet. Sağlayıcı güvenlik için 30 güne kadar kopya tutabilir. [OpenAI](https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt) |
 | Kimi | Kimi uygulaması veya web | Normal hesapla aktarım çalışır. Geçmişsiz yerleşik mod doğrulanmadığı için Kimi bu kategoride sayılmaz. [Kimi Code oturumları](https://moonshotai.github.io/kimi-code/en/guides/sessions.html) |
 

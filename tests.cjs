@@ -8,10 +8,12 @@ test('each web integration is scoped to its own official HTTPS hosts',()=>{
   }
   for (const url of ['https://claude.ai.example.org/','http://grok.com/','https://grok.com:4433/','file:///demo','invalid']) assert.equal(toolForUrl(url),null);
 });
-test('five distinct workflows plus Kimi with explicitly ordinary history',()=>{
-  assert.equal(Object.keys(providers).length,6);
+test('seven workflows including Perplexity with explicit privacy controls',()=>{
+  assert.equal(Object.keys(providers).length,7);
   assert.match(providers.Kimi.check,/normal sohbet/);
   assert.equal(providers.Codex.url,null);
+  assert.equal(toolForUrl('https://www.perplexity.ai/'), 'Perplexity');
+  assert.match(providers.Perplexity.check,/Incognito/);
 });
 test('minimal gesture-based extension permissions; no persisted conversation access',()=>{
   const manifest=require('./manifest.json');

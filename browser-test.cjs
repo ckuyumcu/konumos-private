@@ -13,14 +13,14 @@ const {chromium} = require('playwright');
     await page.locator('#question').fill('SENTETIK SORU 2030');
     await page.locator('#save').click();
     assert.match(await page.locator('#status').innerText(),/oturum türünü/);
-    for (const name of ['Codex','Kimi','Gemini','Grok','Claude','ChatGPT']) {
+    for (const name of ['Codex','Kimi','Gemini','Grok','Claude','ChatGPT','Perplexity']) {
       await page.getByRole('button',{name,exact:true}).click();
       assert.equal(await page.locator('#confirm').isChecked(), false);
       await page.locator('#confirm').check();
       await page.locator('#answer').fill(name+' <example> yanıtı');
       await page.locator('#save').click();
     }
-    assert.equal(await page.locator('#results article').count(),6);
+    assert.equal(await page.locator('#results article').count(),7);
     assert.equal(await page.locator('#question').getAttribute('readonly'),'');
     assert.equal(await page.locator('#results example').count(),0);
     await page.setViewportSize({width:390,height:750});
@@ -33,6 +33,6 @@ const {chromium} = require('playwright');
     await page.reload();
     assert.equal(await page.locator('#question').inputValue(),'');
     assert.deepEqual(outbound,[]);
-    console.log('PASS: six provider selections; consent; round lock; plain text; session reset; reload; 390px layout; zero web requests.');
+    console.log('PASS: seven provider selections; consent; round lock; plain text; session reset; reload; 390px layout; zero web requests.');
   } finally { await browser.close(); }
 })().catch(e=>{console.error(e.message);process.exitCode=1;});

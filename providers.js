@@ -1,5 +1,6 @@
 'use strict';
 const providers = {
+  Perplexity: {hosts: ['www.perplexity.ai','perplexity.ai'], url: 'https://www.perplexity.ai/', mode: 'Perplexity’de yeni Incognito oturumu açın. Göndermeden önce “You’re incognito” göstergesini kontrol edin.', check: 'Perplexity ekranında Incognito göstergesini gördüm.'},
   Codex: {hosts: [], url: null, mode: 'Codex komut satırı için paketteki codex_private.py başlatıcısını açın. Kurulu hesabı ve geçici oturum seçeneğini kullanır. Normal masaüstü sohbetleri ayrı çalışır.', check: 'Geçici başlatıcıyı açtım.'},
   Kimi: {hosts: ['www.kimi.com','kimi.com','www.kimi.ai','kimi.ai'], url: 'https://www.kimi.com/', mode: 'Kimi uygulamasında veya web hesabınızda çalışır. Bu sürüm Kimi için doğrulanmış bir geçmişsiz sohbet sunmuyor. Normal sohbet Kimi geçmişinde kalabilir.', check: 'Kimi’de normal sohbet kullanıyorum. Soru geçmişte kalabilir.'},
   Gemini: {hosts: ['gemini.google.com'], url: 'https://gemini.google.com/app', mode: 'Kişisel hesabınızda yeni bir geçici sohbet açın. Geçici sohbet işaretini kontrol edin. Bu seçenek iş veya okul hesabında sunulmayabilir.', check: 'Gemini ekranında geçici sohbetin açık olduğunu gördüm.'},
